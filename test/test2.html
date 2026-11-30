@@ -1,0 +1,60 @@
+<style>
+    .container{
+
+    }
+    .container .code{
+        background: #001;
+        padding:30px 15px;
+        border-radius: 14px;
+        display: flex;
+        flex-direction: column;
+        transform: rotate(3deg);
+        height: 200px;
+        margin-left: 40px;
+    }
+    .note{
+        padding: 30px;
+        background: aqua;
+        width: 100px;
+        border-radius: 15px;
+        position: relative;
+        z-index: 1;
+        animation: top_ani 3s linear infinite;
+    }
+    .note.top{
+        transform:translate(0,20px);
+    }
+    .note.bottom{
+        transform:translate(0,-30px);
+    }
+
+    @keyframes top_ani {
+        0%, 100%{
+            transform: translate(0,30);
+        }
+        50%{
+            transform: translate(0,0);
+        }
+    }
+</style>
+
+<div class="container">
+    <div class="content">
+        <div class="note top"></div>
+        <div class="code">
+            <div class="line">
+               <span class="numb"> 1</span> <span style="color:red"> from</span> <span style="color: aqua;">fescode</span> import Studio
+
+            </div> 
+            2
+            3studio = Studio(city="Abuja")
+            4# idea → product
+            5app = studio.design(idea)
+            6app.train(model="custom-ml")
+            7app.deploy(scale=True)
+            8
+            9return "shipped ✓"
+        </div>
+        <div class="note bottom"></div>
+    </div>
+</div>
